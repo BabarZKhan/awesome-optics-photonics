@@ -40,6 +40,7 @@ before my BoF session at [FOSDEM 2026.](https://fosdem.org/2026/schedule/event/G
 - [Lunima](https://github.com/aignermax/Lunima)
 - [Connect-A-PIC](https://github.com/Akhetonics/Connect-A-PIC)
 - [PhotonCalc](https://github.com/NarwhalThePong/photoncalc)
+- [optics-agent-skills](https://github.com/laweit-lxy/optics-agent-skills)
 
 # Compilers [WIP]
 - [core-plugins-catalyst](https://github.com/munich-quantum-toolkit/core-plugins-catalyst)
