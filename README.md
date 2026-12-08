@@ -42,6 +42,8 @@ before my BoF session at [FOSDEM 2026.](https://fosdem.org/2026/schedule/event/G
 - [PhotonCalc](https://github.com/NarwhalThePong/photoncalc)
 - [optics-agent-skills](https://github.com/laweit-lxy/optics-agent-skills)
 - [Open-Photonics](https://www.kithminrw.com/silicon-photonics-lasers-tutorial/)
+- [accelforge](https://github.com/Accelergy-Project/accelforge)
+- [lightning-lts](https://github.com/open-photonics/lightning-lts)
 
 # Compilers [WIP]
 - [core-plugins-catalyst](https://github.com/munich-quantum-toolkit/core-plugins-catalyst)
@@ -49,6 +51,10 @@ before my BoF session at [FOSDEM 2026.](https://fosdem.org/2026/schedule/event/G
 - [qllvm](https://github.com/QCFlow/QLLVM)
 - [quantumc](https://github.com/leonardopagliochini/QuantumC)
 - [dqc1](https://github.com/Quantum-Blade1/dqc1)
+- [awen](https://github.com/marcpoliquin5/awen)
+- [Q-ANT-GmbH](https://github.com/Q-ANT-GmbH/qant_native_computing_toolkit)
+- [pytorch-onn](https://github.com/JeremieMelo/pytorch-onn)
+- [neurophox](https://github.com/solgaardlab/neurophox)
 
 
 # Educational Videos[WIP]
