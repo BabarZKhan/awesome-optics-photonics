@@ -42,6 +42,7 @@ before my BoF session at [FOSDEM 2026.](https://fosdem.org/2026/schedule/event/G
 - [PhotonCalc](https://github.com/NarwhalThePong/photoncalc)
 - [optics-agent-skills](https://github.com/laweit-lxy/optics-agent-skills)
 - [Open-Photonics](https://www.kithminrw.com/silicon-photonics-lasers-tutorial/)
+- [rov-fiber-tether-tools](https://github.com/zbl1998-sdjn/rov-fiber-tether-tools) - Browser and Node.js calculators for a robot on a fiber tether: transceiver matching, plug types, and checking OTDR or power meter readings (MIT).
 
 # Compilers [WIP]
 - [core-plugins-catalyst](https://github.com/munich-quantum-toolkit/core-plugins-catalyst)
