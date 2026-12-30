@@ -75,3 +75,5 @@ before my BoF session at [FOSDEM 2026.](https://fosdem.org/2026/schedule/event/G
 # Software resource guides
 
 - [Optics · Photonics](https://github.com/Cherish0925/optics-photonics) - Bilingual software catalogue with physical methods, licensing, programming interfaces and primary sources; offline HTML and reusable JSON.
+- [phi24](https://payhip.com/b/mWw35) - time mirror design package. Paid, source-available, simulation only (not open source); evaluation US$499, commercial US$4,999.
+- [Faza](https://payhip.com/b/ZHvPV) - analog coprocessor design package. Paid, source-available, simulation only (not open source); evaluation US$499, commercial US$4,999.
