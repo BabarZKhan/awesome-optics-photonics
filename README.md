@@ -44,6 +44,7 @@ before my BoF session at [FOSDEM 2026.](https://fosdem.org/2026/schedule/event/G
 - [Open-Photonics](https://www.kithminrw.com/silicon-photonics-lasers-tutorial/)
 - [rov-fiber-tether-tools](https://github.com/zbl1998-sdjn/rov-fiber-tether-tools) - Browser and Node.js calculators for a robot on a fiber tether: transceiver matching, plug types, and checking OTDR or power meter readings (MIT).
 - [photonics-engineering-tools](https://github.com/omniwavelength/photonics-engineering-tools) - Zero-dependency Python calculators and RS232/SCPI examples for pulsed laser peak power, linewidth/coherence length, and dBm fiber link power budgets (MIT).
+- [RingTrace](https://github.com/luyan3/ringtrace) - Fits silicon microring transmission scans in Python and reports linewidth, loaded Q, free spectral range and fit residuals.
 
 # Compilers [WIP]
 - [core-plugins-catalyst](https://github.com/munich-quantum-toolkit/core-plugins-catalyst)
