@@ -70,7 +70,7 @@ before my BoF session at [FOSDEM 2026.](https://fosdem.org/2026/schedule/event/G
 - [The Rise of Co-Packaged Optics](https://www.embedded.com/the-rise-of-co-packaged-optics/)
 - [Telecentric magnification and field-of-view guide](https://lumaspecvision.com/blogs/learn/telecentric-lens-calculator) - Free company-hosted browser calculator and worked examples relating sensor size, magnification, field of view and object-space pixel sampling.
 
-- [Iris Thin-Film Coating Designer](https://github.com/SimoesCTT/iris-coating) - Offline Rust thin-film coating designer (GUI/CLI/Android, no internet permission); broadband AR 0.23% reflectance at 550 nm, Bragg reflector 99.76%. Source-available, US$29 one-time; Cauchy/metal-index approximations, design/education tool.
+- [Iris Thin-Film Coating Designer](https://github.com/SimoesCTT/iris-coating) - Offline Rust thin-film coating designer (GUI/CLI/Android, no internet permission); 256 measured materials (refractiveindex.info, CC0), needle synthesis, seven optimizers; BBAR R 0.116% at 550 nm, Bragg reflector 99.74%. Source-available, US$29 one-time.
 
 # Software resource guides
 
